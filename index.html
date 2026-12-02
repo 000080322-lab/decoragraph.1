@@ -1,0 +1,321 @@
+
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Decoragraph | Arte y Diseño · Papel Picado Personalizado</title>
+  
+  <!-- Tipografías Google Fonts: Playfair Display, Great Vibes y Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos separada -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- MENÚ SUPERIOR -->
+  <header>
+    <a href="#inicio" class="brand-box">
+      <img src="img/logo.jpeg" alt="Logo Decoragraph Arte y Diseño">
+      <span class="brand-name">Decoragraph</span>
+    </a>
+
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#identidad">Nuestro Arte</a>
+      <a href="#ocasiones">Para cada ocasión</a>
+      <a href="#video-promo">En acción</a>
+      <a href="#proceso">3 Pasos</a>
+      <a href="#cotizar">Cotizar</a>
+    </nav>
+
+    <button class="btn-wa-header" onclick="abrirWhatsAppDudas()">
+      💬 Tengo una duda
+    </button>
+  </header>
+
+  <!-- 1. PORTADA HERO CON VIDEO DE FONDO -->
+  <section id="inicio" class="hero">
+    <img src="img/logo.jpeg" alt="Decoragraph Arte y Diseño" class="hero-logo-float">
+
+    <video class="hero-video" autoplay muted loop playsinline poster="img/papel%20picado%20personalizado%20nuestra%20boda.jpeg">
+      <source src="img/video%20de%20inicio%20.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <h1>DECORAGRAPH</h1>
+      <div class="hero-subtitle">ARTE Y DISEÑO</div>
+      <p class="hero-desc">
+        Papel picado personalizado calado a medida con tus nombres, fechas especiales o el logotipo de tu negocio.
+      </p>
+      <div class="hero-actions">
+        <a href="#cotizar" class="btn-canva-outline">COTIZAR MI DISEÑO</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SEGUNDA SECCIÓN: IDENTIDAD + CUADRÍCULA DE 4 FOTOS REALES -->
+  <section id="identidad">
+    <div class="identity-grid">
+      <div class="identity-text">
+        <h2>Dale identidad única a tu evento</h2>
+        <p>
+          Le damos vida a tus diseños, nombres, fechas, temática o logotipo. Tú lo piensas y nosotros lo creamos.
+        </p>
+        <a href="#cotizar" class="btn-canva-outline">COTIZAR MI DISEÑO</a>
+      </div>
+
+      <div class="photo-collage-4">
+        <div class="collage-item">
+          <img src="img/papel%20picado%20institucional%20dif%20emiliano%20zaparta.jpeg" alt="Papel picado institucional DIF Emiliano Zapata">
+        </div>
+        <div class="collage-item">
+          <img src="img/papel%20picado%20personalizado%20nuestra%20boda.jpeg" alt="Papel picado personalizado Nuestra Boda">
+        </div>
+        <div class="collage-item">
+          <img src="img/papel%20picado%20con%20logotipo%20dulce%20antojo.jpeg" alt="Papel picado con logotipo Dulce Antojo">
+        </div>
+        <div class="collage-item">
+          <img src="img/papel%20picado%20artesanal%20multicolor.jpeg" alt="Papel picado artesanal multicolor">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. TERCERA SECCIÓN: PARA CADA OCASIÓN CON CARRUSELES -->
+  <section id="ocasiones">
+    <div class="occasions-top-bar">
+      <h2>Para cada ocasión</h2>
+      <a href="#cotizar" class="btn-canva-outline">COTIZAR MI DISEÑO</a>
+    </div>
+
+    <div class="occasions-grid">
+
+      <!-- CARRUSEL 1: BODAS Y XV AÑOS -->
+      <article class="occasion-card">
+        <div class="mini-carousel" data-carousel="0">
+          <div class="carousel-track">
+            <img src="img/papel%20picado%20personalizado%20nuestra%20boda.jpeg" alt="Papel picado Nuestra Boda">
+            <img src="img/mi%20boda%202.jpeg" alt="Papel picado Mi Boda 2">
+            <img src="img/boda%203.jpeg" alt="Papel picado Boda 3">
+          </div>
+          <button class="carousel-btn prev" onclick="moverCarrusel(0, -1)" aria-label="Anterior">‹</button>
+          <button class="carousel-btn next" onclick="moverCarrusel(0, 1)" aria-label="Siguiente">›</button>
+          <div class="carousel-dots"></div>
+        </div>
+        <div class="occasion-body">
+          <div>
+            <h3>Bodas y XV Años</h3>
+            <p>Nombres, fechas especiales, iniciales con acabados elegantes y únicos para tu evento.</p>
+          </div>
+          <a href="#cotizar" class="card-link" onclick="preseleccionarEvento('Boda / XV Años / Bautizo')">Cotizar para mi evento →</a>
+        </div>
+      </article>
+
+      <!-- CARRUSEL 2: CUMPLEAÑOS Y FIESTAS TEMÁTICAS -->
+      <article class="occasion-card">
+        <div class="mini-carousel" data-carousel="1">
+          <div class="carousel-track">
+            <img src="img/fiestas%201.jpeg" alt="Papel picado Fiesta 1">
+            <img src="img/fiesta%202%20.jpeg" alt="Papel picado Fiesta 2">
+            <img src="img/fiesta%203.jpeg" alt="Papel picado Fiesta 3">
+          </div>
+          <button class="carousel-btn prev" onclick="moverCarrusel(1, -1)" aria-label="Anterior">‹</button>
+          <button class="carousel-btn next" onclick="moverCarrusel(1, 1)" aria-label="Siguiente">›</button>
+          <div class="carousel-dots"></div>
+        </div>
+        <div class="occasion-body">
+          <div>
+            <h3>Cumpleaños y Fiestas Temáticas</h3>
+            <p>Personajes y colores combinados especialmente para ti.</p>
+          </div>
+          <a href="#cotizar" class="card-link" onclick="preseleccionarEvento('Cumpleaños / Temático')">Cotizar diseño temático →</a>
+        </div>
+      </article>
+
+      <!-- CARRUSEL 3: NEGOCIOS Y EVENTOS CORPORATIVOS -->
+      <article class="occasion-card">
+        <div class="mini-carousel" data-carousel="2">
+          <div class="carousel-track">
+            <img src="img/papel%20picado%20con%20logotipo%20dulce%20antojo.jpeg" alt="Papel picado logotipo Dulce Antojo">
+            <img src="img/papel%20picado%20institucional%20dif%20emiliano%20zaparta.jpeg" alt="Papel picado institucional DIF">
+            <img src="img/papel%20picado%20con%20logotipo%20dulce%20antojo.jpeg" alt="Papel picado para negocios y restaurantes">
+          </div>
+          <button class="carousel-btn prev" onclick="moverCarrusel(2, -1)" aria-label="Anterior">‹</button>
+          <button class="carousel-btn next" onclick="moverCarrusel(2, 1)" aria-label="Siguiente">›</button>
+          <div class="carousel-dots"></div>
+        </div>
+        <div class="occasion-body">
+          <div>
+            <h3>Negocios y Eventos Corporativos</h3>
+            <p>Tu logotipo calado en colores y texturas que demuestran tu esencia.</p>
+          </div>
+          <a href="#cotizar" class="card-link" onclick="preseleccionarEvento('Negocio / Logotipo')">Cotizar para mi negocio →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 4. VIDEO CORTO DESPUÉS DE LOS CARRUSELES -->
+  <section id="video-promo">
+    <div class="promo-wrapper">
+      <div class="promo-video-frame">
+        <video autoplay muted loop controls playsinline poster="img/papel%20picado%20personalizado%20nuestra%20boda.jpeg">
+          <source src="img/video%20en%20medio%20.mp4" type="video/mp4">
+          Tu navegador no soporta reproducción de video.
+        </video>
+      </div>
+
+      <div class="promo-text">
+        <h2>Diseños personalizados <span class="script-accent">en movimiento</span></h2>
+        <p>
+          Mira cómo lucen nuestros cortes de precisión en diferentes tonos, tipografías y siluetas. Cada banderín se prepara sobre pedido para adaptarse a la temática de tu celebración o marca.
+        </p>
+        <div class="feature-pills">
+          <span class="pill">🎨 Papel china o plástico</span>
+          <span class="pill">✂️ Calado limpio y detallado</span>
+          <span class="pill">📐 Tiras listas para colgar</span>
+        </div>
+        <a href="#cotizar" class="btn-canva-outline">SOLICITAR COTIZACIÓN</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PÍDELO EN 3 PASOS -->
+  <section id="proceso">
+    <div class="steps-container">
+      <div class="steps-header">
+        <h2>Pídelo en 3 pasos</h2>
+        <p class="steps-sub">Haz clic en cada paso para ver los detalles de nuestro proceso.</p>
+      </div>
+
+      <div class="steps-interactive">
+        <div class="step-card active-step" onclick="seleccionarPaso(1, this)">
+          <span class="step-number">01</span>
+          <h3>Cuéntanos tu idea</h3>
+          <p>Elige colores, material y dinos cuál es tu idea a la cual quieres darle vida.</p>
+        </div>
+
+        <div class="step-card" onclick="seleccionarPaso(2, this)">
+          <span class="step-number">02</span>
+          <h3>Creación en conjunto</h3>
+          <p>Te enviamos una muestra de tu diseño antes de cortar, para que quede perfecto.</p>
+        </div>
+
+        <div class="step-card" onclick="seleccionarPaso(3, this)">
+          <span class="step-number">03</span>
+          <h3>Recibe y decora</h3>
+          <p>Producimos tus tiras y las enviamos listas para decorar.</p>
+        </div>
+      </div>
+
+      <div id="detalle-paso" class="step-detail-banner">
+        <strong>Paso 1:</strong> Dinos qué celebras, tus colores favoritos y el texto o logotipo. Te asesoramos con el material y la cantidad de metros ideal.
+      </div>
+
+      <div class="steps-cta-right">
+        <a href="#cotizar" class="btn-canva-outline">COTIZAR MI DISEÑO</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. RESEÑAS DE CLIENTES -->
+  <section id="resenas">
+    <div class="reviews-layout">
+      <div>
+        <h2>Reseñas de clientes</h2>
+      </div>
+
+      <div class="reviews-list">
+        <div class="review-item">
+          <img class="review-avatar" src="img/papel%20picado%20personalizado%20nuestra%20boda.jpeg" alt="Papel picado para boda">
+          <div class="review-info">
+            <h4>Malena Elvina</h4>
+            <p>“Quedamos encantados con las tiras personalizadas para nuestra boda. El corte del nombre y las flores se veía increíble en todas las fotos.”</p>
+          </div>
+        </div>
+
+        <div class="review-item">
+          <img class="review-avatar" src="img/papel%20picado%20con%20logotipo%20dulce%20antojo.jpeg" alt="Papel picado con logotipo">
+          <div class="review-info">
+            <h4>Nicolás Bentley</h4>
+            <p>“Pedimos papel picado en plástico con el logotipo de nuestra cafetería y resistió perfecto en el exterior. Excelente atención.”</p>
+          </div>
+        </div>
+
+        <div class="review-item">
+          <img class="review-avatar" src="img/papel%20picado%20artesanal%20multicolor.jpeg" alt="Papel picado artesanal multicolor">
+          <div class="review-info">
+            <h4>Alyanna Silvestre</h4>
+            <p>“Me mandaron la muestra digital antes de cortar y ajustaron cada detalle tal como lo imaginé para mi fiesta temática.”</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. ENVÍANOS TU DISEÑO / FORMULARIO WHATSAPP -->
+  <section id="cotizar">
+    <div class="quote-layout">
+      <div class="quote-form-box">
+        <h2>Envíanos tu diseño</h2>
+        <form id="formCotizacion" onsubmit="enviarCotizacionWhatsApp(event)">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" placeholder="Tu nombre completo" required />
+          </div>
+
+          <div class="form-group">
+            <label for="tipoEvento">Tipo de evento</label>
+            <select id="tipoEvento" required>
+              <option value="" disabled selected>Selecciona una opción...</option>
+              <option value="Boda / XV Años / Bautizo">Boda / XV Años / Bautizo</option>
+              <option value="Cumpleaños / Temático">Cumpleaños / Fiesta Temática</option>
+              <option value="Negocio / Logotipo">Negocio / Evento Corporativo</option>
+              <option value="Día de Muertos / Fiestas Patrias">Día de Muertos / Fiestas Patrias</option>
+              <option value="Otro evento especial">Otro evento especial</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="fechaEvento">Fecha del evento</label>
+            <input type="date" id="fechaEvento" required />
+          </div>
+
+          <button type="submit" class="btn-submit-wa">
+            Solicitar cotización por WhatsApp 📲
+          </button>
+        </form>
+      </div>
+
+      <div class="quote-brand-display">
+        <img src="img/logo.jpeg" alt="Decoragraph Arte y Diseño Logo">
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="social-links">
+      <a class="social-btn" href="https://www.facebook.com/share/1CdV2E5aQQ/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+        Facebook Oficial
+      </a>
+      <a class="social-btn" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+        Instagram
+      </a>
+      <button class="social-btn" onclick="abrirWhatsAppDudas()">
+        WhatsApp Directo
+      </button>
+    </div>
+    <p class="copyright">© 2026 Decoragraph · Arte y Diseño. Todos los derechos reservados. · Xichitepec, Morelos</p>
+  </footer>
+
+  <!-- Archivo JavaScript separado -->
+  <script src="script.js"></script>
+</body>
+</html>
