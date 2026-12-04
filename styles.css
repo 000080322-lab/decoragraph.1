@@ -471,6 +471,8 @@ nav a:hover::after {
 }
 
 .promo-video-frame {
+  max-width: 420px;
+  margin: 0 auto;
   border-radius: 18px;
   overflow: hidden;
   box-shadow: var(--shadow-card);
@@ -481,8 +483,8 @@ nav a:hover::after {
 .promo-video-frame video {
   width: 100%;
   display: block;
-  max-height: 440px;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
 }
 
 .promo-text h2 {
